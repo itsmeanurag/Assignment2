@@ -1,0 +1,11 @@
+*** VRIDHI   /   TAX INVOICE # BILL/035
+   // copy  ..   भुगतान   •  scanned     
+PO # PO-035    GSTIN  # 27ABCDE0035F1Z3
+Ln  |  Part  |  Qty  |  INR/unit
+ 1  |  Rotor    |  10  |  100
+ 2  |  Bush    |  10  |  100
+ 3  |  Clamp    |  10  |  100
+ 4  |  Nut    |  10  |  100
+ 5  |  Stud    |  10  |  100
+ 6  |  Pin    |  10  |  100
+CGST: 9%   SGST: 9%

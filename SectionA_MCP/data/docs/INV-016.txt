@@ -1,0 +1,10 @@
+*** VRIDHI   /   TAX INVOICE # BILL/016
+PO # PO-016    GSTIN : 29ABCDE0016F1Z2
+Ln | Part | Qty | INR/unit
+ 1 | Rotor   | 10 | 100.01
+ 2 | Bush   | 10 | 100
+ 3 | Clamp   | 10 | 100
+ 4 | Nut   | 10 | 100
+ 5 | Stud   | 10 | 100
+ 6 | Pin   | 10 | 100
+IGST = 18%

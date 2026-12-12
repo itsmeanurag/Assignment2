@@ -1,0 +1,12 @@
+{"step": 1, "agent": "orchestrator_agent", "event": "plan", "tool": null, "args": {"tools": ["invoice_list"]}, "status": "ok", "latency_ms": 0}
+{"step": 2, "agent": "orchestrator_agent", "event": "tool_call", "tool": "invoice_list", "args": {}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "orchestrator_agent", "event": "tool_result", "tool": "invoice_list", "args": {"count": 40}, "status": "ok", "latency_ms": 5.01}
+{"step": 4, "agent": "orchestrator_agent", "event": "plan", "tool": null, "args": {"status": "answered", "invoice_id": "INV-017", "reason": "Explicit invoice ID found and matches the request.", "goals": {"extractor_agent": "Extracted invoice details from provided data.", "matcher_agent": "Matched extracted invoice to requested 'INV-017'.", "compliance_agent": "No further actions required as a specific invoice was identified."}}, "status": "ok", "latency_ms": 0}
+{"step": 5, "agent": "orchestrator_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator_agent", "to": "extractor_agent", "goal": "Extracted invoice details from provided data.", "inputs": {"request": "Match INV-017", "vendor_id": "V017", "invoice_id": "INV-017"}}, "status": "ok", "latency_ms": 0}
+{"step": 6, "agent": "extractor_agent", "event": "plan", "tool": null, "args": {"tools": ["invoice_get_text", "vendor_search"]}, "status": "ok", "latency_ms": 0}
+{"step": 7, "agent": "extractor_agent", "event": "tool_call", "tool": "invoice_get_text", "args": {"invoice_id": "INV-017"}, "status": "ok", "latency_ms": 0}
+{"step": 8, "agent": "extractor_agent", "event": "tool_result", "tool": "invoice_get_text", "args": {"count": 1}, "status": "ok", "latency_ms": 6.55}
+{"step": 9, "agent": "extractor_agent", "event": "tool_call", "tool": "vendor_search", "args": {"vendor_id": "V017"}, "status": "ok", "latency_ms": 0}
+{"step": 10, "agent": "extractor_agent", "event": "tool_result", "tool": "vendor_search", "args": {"count": 1}, "status": "ok", "latency_ms": 4.18}
+{"step": 11, "agent": "extractor_agent", "event": "error", "tool": null, "args": {"reason": "Missing tax breakdown"}, "status": "abstained", "latency_ms": 0}
+{"step": 12, "agent": "orchestrator_agent", "event": "final", "tool": null, "args": {"answer": {"reason": "Missing tax breakdown"}, "llm_calls": 4}, "status": "abstained", "latency_ms": 0}

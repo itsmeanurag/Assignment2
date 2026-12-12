@@ -1,0 +1,5 @@
+{"step": 1, "agent": "orchestrator_agent", "event": "plan", "tool": null, "args": {"tools": ["invoice_list"]}, "status": "ok", "latency_ms": 0}
+{"step": 2, "agent": "orchestrator_agent", "event": "tool_call", "tool": "invoice_list", "args": {}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "orchestrator_agent", "event": "tool_result", "tool": "invoice_list", "args": {"count": 40}, "status": "ok", "latency_ms": 13.57}
+{"step": 4, "agent": "orchestrator_agent", "event": "error", "tool": null, "args": {"reason": "Invoice INV-999 was not found in the register"}, "status": "abstained", "latency_ms": 0}
+{"step": 5, "agent": "orchestrator_agent", "event": "final", "tool": null, "args": {"answer": {"reason": "Invoice INV-999 was not found in the register"}, "llm_calls": 1}, "status": "abstained", "latency_ms": 0}

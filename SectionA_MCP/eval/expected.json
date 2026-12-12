@@ -1,0 +1,22 @@
+[
+ ["Match INV-001","matched",[],7080,"CGST_SGST",true],
+ ["Check INV-002","partial",["E01"],7080,"IGST",true],
+ ["चालान INV-003 की जाँच करें","partial",["E02"],6726,"CGST_SGST",true],
+ ["Match INV-004","not_matched",["E03"],0,"IGST",true],
+ ["Check tax and payment INV-005","matched",["E04"],7080,"IGST",true],
+ ["Process INV-006","matched",["E05"],0,"IGST",false],
+ ["Reconcile INV-007","matched",["E06"],0,"CGST_SGST",true],
+ ["Process INV-008","matched",["E07"],0,"IGST",true],
+ ["Payable for INV-009?","partial",["E01","E02"],6643.40,"CGST_SGST",true],
+ ["Check INV-010","matched",[],7080,"IGST",true],
+ ["Match INV-011","matched",[],7056.40,"CGST_SGST",true],
+ ["Match INV-012","partial",["E01","E04"],7044.60,"CGST_SGST",true],
+ ["Match INV-013","partial",["E01","E02","E05","E07"],0,"CGST_SGST",false],
+ ["Check INV-014","matched",[],7080,"IGST",true],
+ ["Match INV-015","not_matched",["E03"],0,"CGST_SGST",true],
+ ["Match INV-016","matched",[],7080,"IGST",true],
+ ["Match INV-017","abstained"],
+ ["Match INV-999","abstained"],
+ ["Check the invoice please","needs_clarification"],
+ ["Reconcile BILL/007","needs_clarification"]
+]

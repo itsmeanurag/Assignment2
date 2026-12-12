@@ -1,0 +1,200 @@
+{"id": "test-0000", "output": {"doc_type": "delivery_challan", "payment_mode": "upi", "vendor_name": "BluePeak & Sons", "gstin": "29LSWPX3449O1ZY", "invoice_date": "2025-05-01", "total_inr": 432579.92}}
+{"id": "test-0001", "output": {"doc_type": "credit_note", "payment_mode": "neft", "vendor_name": "Aditi & Sons", "gstin": "07EADPI3575X1ZP", "invoice_date": "2024-02-22", "total_inr": 28063.5}}
+{"id": "test-0002", "output": {"doc_type": "tax_invoice", "payment_mode": "credit", "vendor_name": "Nitya Steel Works", "gstin": "33BNXPR6123V1ZR", "invoice_date": "2024-08-25", "total_inr": 534600.08}}
+{"id": "test-0003", "output": {"doc_type": "debit_note", "payment_mode": "cash", "vendor_name": "Chennai Industrial Area, Block 7", "gstin": "33HVKPN1095Y1ZB", "invoice_date": "2024-10-21", "total_inr": 519397.61}}
+{"id": "test-0004", "output": {"doc_type": "bill_of_supply", "payment_mode": null, "vendor_name": "Ganga Industrial Supplies", "gstin": "27JAMPD9233Z1ZB", "invoice_date": "2023-10-31", "total_inr": 585658.72}}
+{"id": "test-0005", "output": {"doc_type": "tax_invoice", "payment_mode": null, "vendor_name": "Asha Stationery", "gstin": "33TDEPV9938N1Z4", "invoice_date": "2023-06-24", "total_inr": 377833.39}}
+{"id": "test-0006", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0007", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0008", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0009", "output": {"doc_type": "bill_of_supply", "payment_mode": "credit", "vendor_name": "Udaan Steel Works", "gstin": "24JGDPC4532A1Z2", "invoice_date": "2023-01-03", "total_inr": 783907.83}}
+{"id": "test-0010", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0011", "output": {"doc_type": "credit_note", "payment_mode": "rtgs", "vendor_name": "Anand Depot", "gstin": "07ZQXPL6752A1ZU", "invoice_date": "2024-06-07", "total_inr": 427772.45}}
+{"id": "test-0012", "output": {"doc_type": "proforma_invoice", "payment_mode": "cash", "vendor_name": "Dev Steel Works", "gstin": "27YTWPK5577X1Z9", "invoice_date": "2025-07-24", "total_inr": 470438.56}}
+{"id": "test-0013", "output": {"doc_type": "delivery_challan", "payment_mode": "cheque", "vendor_name": "Ekta & Sons", "gstin": "09EVPPT6198Q1ZW", "invoice_date": "2024-12-13", "total_inr": 487365.42}}
+{"id": "test-0014", "output": {"doc_type": "credit_note", "payment_mode": "cheque", "vendor_name": "Shakti Industrial Supplies", "gstin": "07TGCPF1971V1ZA", "invoice_date": "2025-11-29", "total_inr": 375268.32}}
+{"id": "test-0015", "output": {"doc_type": "debit_note", "payment_mode": "cash", "vendor_name": "Jaya Packaging LLP", "gstin": "33IVEPE7858N1ZW", "invoice_date": "2025-01-22", "total_inr": 764231.77}}
+{"id": "test-0016", "output": {"doc_type": "bill_of_supply", "payment_mode": "rtgs", "vendor_name": "Tulsi Steel Works", "gstin": "29NPJPT7719X1ZW", "invoice_date": "2023-12-22", "total_inr": 315631.59}}
+{"id": "test-0017", "output": {"doc_type": "bill_of_supply", "payment_mode": "credit", "vendor_name": "Noida Industrial Area", "gstin": "09VSMPA4300I1ZF", "invoice_date": "2024-06-14", "total_inr": 104762.37}}
+{"id": "test-0018", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0019", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0020", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0021", "output": {"doc_type": "tax_invoice", "payment_mode": null, "vendor_name": "Mysuru Industrial Area", "gstin": "29LSWPX3449O1ZY", "invoice_date": "2024-12-21", "total_inr": 839891.14}}
+{"id": "test-0022", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0023", "output": {"doc_type": "delivery_challan", "payment_mode": "upi", "vendor_name": "Krishna Packaging LLP", "gstin": "09EENPX9099F1ZA", "invoice_date": "2025-12-12", "total_inr": 511775.55}}
+{"id": "test-0024", "output": {"doc_type": "proforma_invoice", "payment_mode": "neft", "vendor_name": "Tulsi Steel Works", "gstin": "29NPJPT7719X1ZW", "invoice_date": "2025-10-23", "total_inr": 734449.88}}
+{"id": "test-0025", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0026", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0027", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0028", "output": {"doc_type": "delivery_challan", "payment_mode": "cash", "vendor_name": "Pune Industrial Area, Block 2", "gstin": "27LWHPC1078K1Z5", "invoice_date": "2025-01-11", "total_inr": 92638.72}}
+{"id": "test-0029", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0030", "output": {"doc_type": "delivery_challan", "payment_mode": "neft", "vendor_name": "Pune Industrial Area, Block 8", "gstin": "27NYXPD1621D1Z8", "invoice_date": "2025-10-24", "total_inr": 315043.58}}
+{"id": "test-0031", "output": {"doc_type": "bill_of_supply", "payment_mode": "cheque", "vendor_name": "Krishna Packaging LLP", "gstin": "07FYEPO2269J1ZZ", "invoice_date": "2023-03-21", "total_inr": 839344.02}}
+{"id": "test-0032", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0033", "output": {"doc_type": "proforma_invoice", "payment_mode": "credit", "vendor_name": "Shakti Fabrics", "gstin": "07SCQPK4390X1ZT", "invoice_date": "2025-12-03", "total_inr": 479204.68}}
+{"id": "test-0034", "output": {"doc_type": "proforma_invoice", "payment_mode": null, "vendor_name": "Maya Medical Stores", "gstin": "07SSZPM1400P1ZO", "invoice_date": "2025-08-01", "total_inr": 921099.94}}
+{"id": "test-0035", "output": {"doc_type": "tax_invoice", "payment_mode": "neft", "vendor_name": "Indus Trading Co.", "gstin": "07ZYZPB9499R1Z5", "invoice_date": "2025-07-15", "total_inr": 147058.16}}
+{"id": "test-0036", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0037", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0038", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0039", "output": {"doc_type": "proforma_invoice", "payment_mode": "cheque", "vendor_name": "BluePeak & Sons", "gstin": "29LSWPX3449O1ZY", "invoice_date": "2025-08-22", "total_inr": 907194.63}}
+{"id": "test-0040", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0041", "output": {"doc_type": "delivery_challan", "payment_mode": "rtgs", "vendor_name": "Vikas Industrial Supplies", "gstin": "29FSCPN6856K1ZX", "invoice_date": "2023-12-10", "total_inr": 549151.83}}
+{"id": "test-0042", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0043", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0044", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0045", "output": {"doc_type": "delivery_challan", "payment_mode": null, "vendor_name": "Asha Stationery", "gstin": "33TDEPV9938N1Z4", "invoice_date": "2024-06-25", "total_inr": 599181.19}}
+{"id": "test-0046", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0047", "output": {"doc_type": "debit_note", "payment_mode": "rtgs", "vendor_name": "Maya Medical Stores", "gstin": "07SSZPM1400P1ZO", "invoice_date": "2023-05-02", "total_inr": 398232.05}}
+{"id": "test-0048", "output": {"doc_type": "tax_invoice", "payment_mode": "neft", "vendor_name": "Kaveri Packaging LLP", "gstin": "33ILTPS3672T1ZN", "invoice_date": "2025-05-30", "total_inr": 974050.61}}
+{"id": "test-0049", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0050", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0051", "output": {"doc_type": "bill_of_supply", "payment_mode": "upi", "vendor_name": "Shakti Industrial Supplies", "gstin": "27TNNPS4930D1Z9", "invoice_date": "2025-12-12", "total_inr": 784623.16}}
+{"id": "test-0052", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0053", "output": {"doc_type": "delivery_challan", "payment_mode": "cash", "vendor_name": "Krishna Stationery", "gstin": "27LPZPN4985H1ZJ", "invoice_date": "2025-09-22", "total_inr": 762745.77}}
+{"id": "test-0054", "output": {"doc_type": "bill_of_supply", "payment_mode": "cheque", "vendor_name": "Anmol Electronics Pvt Ltd", "gstin": "09VSMPA4300I1ZF", "invoice_date": "2023-09-13", "total_inr": 531787.89}}
+{"id": "test-0055", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0056", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0057", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0058", "output": {"doc_type": "delivery_challan", "payment_mode": "cheque", "vendor_name": "Jaya Packaging LLP", "gstin": "33IVEPE7858N1ZW", "invoice_date": "2024-01-05", "total_inr": 443922.61}}
+{"id": "test-0059", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0060", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0061", "output": {"doc_type": "bill_of_supply", "payment_mode": "credit", "vendor_name": "Ravi Medical Stores", "gstin": "33IYLPO2319D1ZG", "invoice_date": "2023-10-28", "total_inr": 34249.6}}
+{"id": "test-0062", "output": {"doc_type": "bill_of_supply", "payment_mode": "neft", "vendor_name": "Kapoor Distributors", "gstin": "33NTNPX1988L1ZC", "invoice_date": "2025-01-14", "total_inr": 501551.61}}
+{"id": "test-0063", "output": {"doc_type": "delivery_challan", "payment_mode": "cheque", "vendor_name": "Krishna Stationery", "gstin": "27LPZPN4985H1ZJ", "invoice_date": "2024-01-26", "total_inr": 258759.14}}
+{"id": "test-0064", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0065", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0066", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0067", "output": {"doc_type": "proforma_invoice", "payment_mode": null, "vendor_name": "Anmol Electronics Pvt Ltd", "gstin": null, "invoice_date": "2025-04-22", "total_inr": 74316.44}}
+{"id": "test-0068", "output": {"doc_type": "proforma_invoice", "payment_mode": "neft", "vendor_name": "Lotus Packaging LLP", "gstin": "27NYXPD1621D1Z8", "invoice_date": "2025-01-25", "total_inr": 340342.81}}
+{"id": "test-0069", "output": {"doc_type": "bill_of_supply", "payment_mode": "rtgs", "vendor_name": "Prakash Trading Co.", "gstin": "27HOQPC9158H1ZA", "invoice_date": "2023-04-26", "total_inr": 522564.84}}
+{"id": "test-0070", "output": {"doc_type": "debit_note", "payment_mode": "rtgs", "vendor_name": "Shakti Industrial Supplies", "gstin": "27TNNPS4930D1Z9", "invoice_date": "2024-06-14", "total_inr": 976282.9}}
+{"id": "test-0071", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0072", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0073", "output": {"doc_type": "tax_invoice", "payment_mode": "neft", "vendor_name": "Prakash Agro Products", "gstin": "27NODPS2798Y1Z2", "invoice_date": "2025-04-21", "total_inr": 524403.96}}
+{"id": "test-0074", "output": {"doc_type": "tax_invoice", "payment_mode": "credit", "vendor_name": "Dev Steel Works", "gstin": "27YTWPK5577X1Z9", "invoice_date": "2025-08-20", "total_inr": 966481.4}}
+{"id": "test-0075", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0076", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0077", "output": {"doc_type": "proforma_invoice", "payment_mode": "rtgs", "vendor_name": "Ashoka Medical Stores", "gstin": "27ZVKPR3490Q1ZV", "invoice_date": "2025-09-15", "total_inr": 761488.42}}
+{"id": "test-0078", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0079", "output": {"doc_type": "credit_note", "payment_mode": "rtgs", "vendor_name": "Aditi & Sons", "gstin": "07EADPI3575X1ZP", "invoice_date": "2023-03-15", "total_inr": 77839.2}}
+{"id": "test-0080", "output": {"doc_type": "proforma_invoice", "payment_mode": "neft", "vendor_name": "Nitya Steel Works", "gstin": "33BNXPR6123V1ZR", "invoice_date": "2023-10-13", "total_inr": 814438.31}}
+{"id": "test-0081", "output": {"doc_type": "credit_note", "payment_mode": "upi", "vendor_name": "Vikas Industrial Supplies", "gstin": "29FSCPN6856K1ZX", "invoice_date": "2024-11-23", "total_inr": 448727.95}}
+{"id": "test-0082", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0083", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0084", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0085", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0086", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0087", "output": {"doc_type": "credit_note", "payment_mode": null, "vendor_name": "Aarav Agro Products", "gstin": "29ASZPF4234H1ZA", "invoice_date": "2024-07-08", "total_inr": 874018.92}}
+{"id": "test-0088", "output": {"doc_type": "delivery_challan", "payment_mode": "cheque", "vendor_name": "Chennai Industrial Area, Block 3", "gstin": "33IYLPO2319D1ZG", "invoice_date": "2023-04-10", "total_inr": 962369.46}}
+{"id": "test-0089", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0090", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0091", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0092", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0093", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0094", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0095", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0096", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0097", "output": {"doc_type": "credit_note", "payment_mode": "neft", "vendor_name": "Aarav Fabrics", "gstin": "24BQEPX8242X1ZL", "invoice_date": "2023-02-26", "total_inr": 549281.77}}
+{"id": "test-0098", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0099", "output": {"doc_type": "proforma_invoice", "payment_mode": "cheque", "vendor_name": "Asha Stationery", "gstin": "33TDEPV9938N1Z4", "invoice_date": "2024-12-25", "total_inr": 789671.21}}
+{"id": "test-0100", "output": {"doc_type": "credit_note", "payment_mode": "upi", "vendor_name": "Maya Medical Stores", "gstin": "07SSZPM1400P1ZO", "invoice_date": "2024-10-08", "total_inr": 715360.32}}
+{"id": "test-0101", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0102", "output": {"doc_type": "proforma_invoice", "payment_mode": "upi", "vendor_name": "Aarav Steel Works", "gstin": "07ONTPJ5778O1ZG", "invoice_date": "2024-10-01", "total_inr": 715705.4}}
+{"id": "test-0103", "output": {"doc_type": "tax_invoice", "payment_mode": "neft", "vendor_name": "Tara Trading Co.", "gstin": "07AZPPF2821Y1ZG", "invoice_date": "2024-07-26", "total_inr": 351736.27}}
+{"id": "test-0104", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0105", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0106", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0107", "output": {"doc_type": "credit_note", "payment_mode": "cheque", "vendor_name": "Sagar & Sons", "gstin": "07OXQPQ5549F1ZI", "invoice_date": "2025-05-13", "total_inr": 394352.72}}
+{"id": "test-0108", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0109", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0110", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0111", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0112", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0113", "output": {"doc_type": "delivery_challan", "payment_mode": "neft", "vendor_name": "Ravi Industrial Supplies", "gstin": "24MESPS6820O1ZC", "invoice_date": "2023-07-23", "total_inr": 214116.18}}
+{"id": "test-0114", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0115", "output": {"doc_type": "debit_note", "payment_mode": "neft", "vendor_name": "Aarav Agro Products", "gstin": "29ASZPF4234H1ZA", "invoice_date": "2023-05-07", "total_inr": 191638.95}}
+{"id": "test-0116", "output": {"doc_type": "proforma_invoice", "payment_mode": "rtgs", "vendor_name": "Amar Steel Works", "gstin": "07JMKPY3961A1ZL", "invoice_date": "2024-04-11", "total_inr": 338530.14}}
+{"id": "test-0117", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0118", "output": {"doc_type": "delivery_challan", "payment_mode": "neft", "vendor_name": "Amar Steel Works", "gstin": "07JMKPY3961A1ZL", "invoice_date": "2023-01-06", "total_inr": 210739.38}}
+{"id": "test-0119", "output": {"doc_type": "delivery_challan", "payment_mode": "neft", "vendor_name": "Prakash Agro Products", "gstin": "27NODPS2798Y1Z2", "invoice_date": "2025-02-18", "total_inr": 731235.16}}
+{"id": "test-0120", "output": {"doc_type": "bill_of_supply", "payment_mode": null, "vendor_name": "Jaya Packaging LLP", "gstin": "33IVEPE7858N1ZW", "invoice_date": "2024-12-02", "total_inr": 389155.89}}
+{"id": "test-0121", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0122", "output": {"doc_type": "tax_invoice", "payment_mode": "upi", "vendor_name": "Jyoti Industrial Supplies", "gstin": "27LJAPY2351P1ZC", "invoice_date": "2025-05-18", "total_inr": 424527.57}}
+{"id": "test-0123", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0124", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0125", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0126", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0127", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0128", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0129", "output": {"doc_type": "tax_invoice", "payment_mode": null, "vendor_name": "BluePeak & Sons", "gstin": "29LSWPX3449O1ZY", "invoice_date": "2025-11-20", "total_inr": 275399.01}}
+{"id": "test-0130", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0131", "output": {"doc_type": "bill_of_supply", "payment_mode": null, "vendor_name": "Milan Enterprises", "gstin": "07DOLPK5636J1ZH", "invoice_date": "2025-01-21", "total_inr": 312342.35}}
+{"id": "test-0132", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0133", "output": {"doc_type": "credit_note", "payment_mode": "rtgs", "vendor_name": "Maya Medical Stores", "gstin": "07OJBPA7374O1ZJ", "invoice_date": "2024-01-13", "total_inr": 596891.57}}
+{"id": "test-0134", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0135", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0136", "output": {"doc_type": "proforma_invoice", "payment_mode": null, "vendor_name": "Lakshmi Electronics Pvt Ltd", "gstin": "29BCMPY9604M1ZH", "invoice_date": "2025-05-26", "total_inr": null}}
+{"id": "test-0137", "output": {"doc_type": "bill_of_supply", "payment_mode": "cheque", "vendor_name": "Nitya Steel Works", "gstin": "33BNXPR6123V1ZR", "invoice_date": "2024-04-11", "total_inr": 955012.96}}
+{"id": "test-0138", "output": {"doc_type": "credit_note", "payment_mode": "rtgs", "vendor_name": "Krishna Packaging LLP", "gstin": "09EENPX9099F1ZA", "invoice_date": "2024-12-22", "total_inr": 583374.11}}
+{"id": "test-0139", "output": {"doc_type": "proforma_invoice", "payment_mode": "neft", "vendor_name": "Asha Stationery", "gstin": "33TDEPV9938N1Z4", "invoice_date": "2025-12-21", "total_inr": 313506.03}}
+{"id": "test-0140", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0141", "output": {"doc_type": "credit_note", "payment_mode": "rtgs", "vendor_name": "Jyoti Industrial Supplies", "gstin": "27LJAPY2351P1ZC", "invoice_date": "2025-07-09", "total_inr": 819563.39}}
+{"id": "test-0142", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0143", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0144", "output": {"doc_type": "proforma_invoice", "payment_mode": "cheque", "vendor_name": "BluePeak Trading Co.", "gstin": "07UDGPG5750M1ZR", "invoice_date": "2023-03-05", "total_inr": 679066.88}}
+{"id": "test-0145", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0146", "output": {"doc_type": "proforma_invoice", "payment_mode": "upi", "vendor_name": "Deepak Fabrics", "gstin": "07IVVPT8520L1ZE", "invoice_date": "2024-08-12", "total_inr": 370849.64}}
+{"id": "test-0147", "output": {"doc_type": "tax_invoice", "payment_mode": null, "vendor_name": "Tara Trading Co.", "gstin": "24ZOKPW5704Y1Z1", "invoice_date": "2024-03-11", "total_inr": 345011.55}}
+{"id": "test-0148", "output": {"doc_type": "proforma_invoice", "payment_mode": "upi", "vendor_name": "Sagar & Sons", "gstin": "07OXQPQ5549F1ZI", "invoice_date": "2025-07-05", "total_inr": 920837.53}}
+{"id": "test-0149", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0150", "output": {"doc_type": "debit_note", "payment_mode": "neft", "vendor_name": "Krishna Electronics Pvt Ltd", "gstin": "07OCJPX9391E1ZJ", "invoice_date": "2025-11-21", "total_inr": 385710.59}}
+{"id": "test-0151", "output": {"doc_type": "credit_note", "payment_mode": null, "vendor_name": "Orchid Retail", "gstin": "07VSFPY8623P1Z6", "invoice_date": "2024-09-05", "total_inr": 770640.77}}
+{"id": "test-0152", "output": {"doc_type": "bill_of_supply", "payment_mode": "credit", "vendor_name": "Ravi Packaging LLP", "gstin": "33HVKPN1095Y1ZB", "invoice_date": "2023-10-18", "total_inr": 596749.61}}
+{"id": "test-0153", "output": {"doc_type": "tax_invoice", "payment_mode": "neft", "vendor_name": "Anmol Electronics Pvt Ltd", "gstin": "09VSMPA4300I1ZF", "invoice_date": "2023-07-17", "total_inr": 219326.06}}
+{"id": "test-0154", "output": {"doc_type": "debit_note", "payment_mode": "neft", "vendor_name": "Deepak Fabrics", "gstin": "09KETPP3601P1ZH", "invoice_date": "2025-08-30", "total_inr": 508472.0}}
+{"id": "test-0155", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0156", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0157", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0158", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0159", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0160", "output": {"doc_type": "bill_of_supply", "payment_mode": "neft", "vendor_name": "Asha Stationery", "gstin": "33TDEPV9938N1Z4", "invoice_date": "2025-05-03", "total_inr": 701190.42}}
+{"id": "test-0161", "output": {"doc_type": "delivery_challan", "payment_mode": "upi", "vendor_name": "Udaan Steel Works", "gstin": null, "invoice_date": "2023-01-05", "total_inr": 413614.05}}
+{"id": "test-0162", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0163", "output": {"doc_type": "proforma_invoice", "payment_mode": "cheque", "vendor_name": "Anmol Trading Co.", "gstin": "09KBDPW8296M1Z9", "invoice_date": "2023-11-05", "total_inr": 866561.75}}
+{"id": "test-0164", "output": {"doc_type": "bill_of_supply", "payment_mode": null, "vendor_name": "Noida Industrial Area", "gstin": "07JSJPN3694M1ZQ", "invoice_date": "2025-09-24", "total_inr": 768350.7}}
+{"id": "test-0165", "output": {"doc_type": "credit_note", "payment_mode": "cheque", "vendor_name": "Prakash Trading Co.", "gstin": "27HOQPC9158H1ZA", "invoice_date": "2023-06-29", "total_inr": 790430.42}}
+{"id": "test-0166", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0167", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0168", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0169", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0170", "output": {"doc_type": "proforma_invoice", "payment_mode": "neft", "vendor_name": "Nitya Steel Works", "gstin": "33BNXPR6123V1ZR", "invoice_date": "2025-10-22", "total_inr": 791790.55}}
+{"id": "test-0171", "output": {"doc_type": "proforma_invoice", "payment_mode": "cash", "vendor_name": "Amar Steel Works", "gstin": "07JMKPY3961A1ZL", "invoice_date": "2023-01-30", "total_inr": 321883.7}}
+{"id": "test-0172", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0173", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0174", "output": {"doc_type": "delivery_challan", "payment_mode": null, "vendor_name": "Shakti Electronics Pvt Ltd", "gstin": "33HIKPR5528U1Z3", "invoice_date": "2025-11-23", "total_inr": 475086.14}}
+{"id": "test-0175", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0176", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0177", "output": {"doc_type": "debit_note", "payment_mode": "neft", "vendor_name": "Prakash Trading Co.", "gstin": "07DMTPP3227O1Z7", "invoice_date": "2025-03-05", "total_inr": 104061.11}}
+{"id": "test-0178", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0179", "output": {"doc_type": "tax_invoice", "payment_mode": "neft", "vendor_name": "Vikas Industrial Supplies", "gstin": "29FSCPN6856K1ZX", "invoice_date": "2023-07-07", "total_inr": 457433.16}}
+{"id": "test-0180", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0181", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0182", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0183", "output": {"doc_type": "bill_of_supply", "payment_mode": "upi", "vendor_name": "Krishna Stationery", "gstin": "27LPZPN4985H1ZJ", "invoice_date": "2023-11-01", "total_inr": 523382.56}}
+{"id": "test-0184", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0185", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0186", "output": {"doc_type": "delivery_challan", "payment_mode": "rtgs", "vendor_name": "Sagar Steel Works", "gstin": "29GPUPK1602X1ZN", "invoice_date": "2023-01-13", "total_inr": 43541.23}}
+{"id": "test-0187", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0188", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0189", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0190", "output": {"doc_type": "debit_note", "payment_mode": "upi", "vendor_name": "Tulsi Steel Works", "gstin": "29NPJPT7719X1ZW", "invoice_date": "2023-12-24", "total_inr": 700527.22}}
+{"id": "test-0191", "output": {"doc_type": "credit_note", "payment_mode": "cheque", "vendor_name": "Ekta & Sons", "gstin": "09EVPPT6198Q1ZW", "invoice_date": "2025-12-10", "total_inr": 569072.45}}
+{"id": "test-0192", "output": {"doc_type": "tax_invoice", "payment_mode": "cheque", "vendor_name": "Lakshmi & Sons", "gstin": "33MNKPF5434O1ZF", "invoice_date": "2023-12-21", "total_inr": 775634.98}}
+{"id": "test-0193", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0194", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0195", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0196", "output": {"doc_type": "debit_note", "payment_mode": "rtgs", "vendor_name": "Aarav Fabrics", "gstin": "07GTZPE1213Z1ZJ", "invoice_date": "2025-06-08", "total_inr": 92575.75}}
+{"id": "test-0197", "output": {"doc_type": "credit_note", "payment_mode": "neft", "vendor_name": "Ravi Industrial Supplies", "gstin": "24MESPS6820O1ZC", "invoice_date": "2025-11-09", "total_inr": 385421.9}}
+{"id": "test-0198", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}
+{"id": "test-0199", "output": {"doc_type": null, "payment_mode": null, "vendor_name": null, "gstin": null, "invoice_date": null, "total_inr": null}}

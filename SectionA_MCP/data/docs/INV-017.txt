@@ -1,0 +1,9 @@
+*** VRIDHI   /   TAX INVOICE # BILL/017
+PO # PO-017    GSTIN : 27ABCDE0017F1Z5
+Ln | Part | Qty | INR/unit
+ 1 | Rotor   | 10 | 100
+ 2 | Bush   | 10 | 100
+ 3 | Clamp   | 10 | 100
+ 4 | Nut   | 10 | 100
+ 5 | Stud   | 10 | 100
+ 6 | Pin   | 10 | 100

@@ -1,0 +1,149 @@
+{
+  "answer_accuracy": 1.0,
+  "sub_agent_accuracy": 1.0,
+  "tool_choice_accuracy": 1.0,
+  "citation_accuracy": 1.0,
+  "correct_abstained": 2,
+  "cases": [
+    {
+      "case_id": "test-001",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-002",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-003",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-004",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-005",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-006",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-007",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-008",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-009",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-010",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-011",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-012",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-013",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-014",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-015",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-016",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-017",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-018",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-019",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    },
+    {
+      "case_id": "test-020",
+      "answer": true,
+      "sub_agent": true,
+      "tool_choice": true,
+      "citation": true
+    }
+  ]
+}

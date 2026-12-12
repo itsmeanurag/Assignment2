@@ -1,0 +1,11 @@
+*** VRIDHI   /   TAX INVOICE # BILL/029
+   // copy  ..   भुगतान   •  scanned     
+PO # PO-029    GSTIN  # 27ABCDE0029F1Z1
+Ln  |  Part  |  Qty  |  INR/unit
+ 1  |  Rotor    |  10  |  100
+ 2  |  Bush    |  10  |  100
+ 3  |  Clamp    |  10  |  100
+ 4  |  Nut    |  10  |  100
+ 5  |  Stud    |  10  |  100
+ 6  |  Pin    |  10  |  100
+CGST: 9%   SGST: 9%

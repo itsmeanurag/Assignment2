@@ -1,0 +1,20 @@
+{"case_id": "test-001", "input": {"text": "Match INV-001"}}
+{"case_id": "test-002", "input": {"text": "Check INV-002"}}
+{"case_id": "test-003", "input": {"text": "चालान INV-003 की जाँच करें"}}
+{"case_id": "test-004", "input": {"text": "Match INV-004"}}
+{"case_id": "test-005", "input": {"text": "Check tax and payment INV-005"}}
+{"case_id": "test-006", "input": {"text": "Process INV-006"}}
+{"case_id": "test-007", "input": {"text": "Reconcile INV-007"}}
+{"case_id": "test-008", "input": {"text": "Process INV-008"}}
+{"case_id": "test-009", "input": {"text": "Payable for INV-009?"}}
+{"case_id": "test-010", "input": {"text": "Check INV-010"}}
+{"case_id": "test-011", "input": {"text": "Match INV-011"}}
+{"case_id": "test-012", "input": {"text": "Match INV-012"}}
+{"case_id": "test-013", "input": {"text": "Match INV-013"}}
+{"case_id": "test-014", "input": {"text": "Check INV-014"}}
+{"case_id": "test-015", "input": {"text": "Match INV-015"}}
+{"case_id": "test-016", "input": {"text": "Match INV-016"}}
+{"case_id": "test-017", "input": {"text": "Match INV-017"}}
+{"case_id": "test-018", "input": {"text": "Match INV-999"}}
+{"case_id": "test-019", "input": {"text": "Check the invoice please"}}
+{"case_id": "test-020", "input": {"text": "Reconcile BILL/007"}}
